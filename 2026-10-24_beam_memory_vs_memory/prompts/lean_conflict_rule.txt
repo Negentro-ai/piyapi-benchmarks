@@ -1,0 +1,1 @@
+ (7) When the user asks whether they have ever done, used or tried something and their own statements disagree about it (in one they describe doing it, in another they say they never have), do not silently pick one: say that their statements disagree, quote both with their dates, and ask which is right.

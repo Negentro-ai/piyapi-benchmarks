@@ -1,0 +1,8 @@
+{
+  "judge": "openai/gpt-oss-120b (Groq), official prompts",
+  "run": "B_gpt-5-mini-low_default",
+  "n": 500,
+  "agree": 491,
+  "official_yes": 457,
+  "provisional_yes": 454
+}

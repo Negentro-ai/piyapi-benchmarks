@@ -1,0 +1,1027 @@
+{
+  "label": "pastdev_recall_ourprompt_haiku55_samerules_contra",
+  "split": "10M",
+  "foreign": "results_10m.jsonl",
+  "promptRules": "product",
+  "timestamp": "2026-10-27T10:41:19.565Z",
+  "rows": [
+    {
+      "chatId": 1,
+      "cat": "contradiction_resolution",
+      "qIdx": 0,
+      "question": "Have I set up diagnostic logs to capture shard distribution errors in my sharding implementation?",
+      "memories": 23,
+      "tokens": 7097,
+      "theirUsedEvidenceTokens": 7938,
+      "theirScore": 1,
+      "promptHash": "5c3b7a879fb585e8c43e48b01cfaa857",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "**Probably not, based on what I have.** The only statement about your own setup is from 2025-02-01: \"I've never set up diagnostic logs to capture shard distribution errors.\" Nothing later says you set them up. Your later goal is to set them up, and you were asking for help doing so.\n\nThe excerpts contain logging code you shared or that was suggested to you, all dated 2025-02-01. That code (a `logging.basicConfig` call writing to `shard_distribution_errors.log`, plus a `capture_shard_distribution_error` function, and later a version with error codes and a `sharding.log` handler) shows the approach. However, those are examples, not confirmation that the code is running in your system.\n\nI can't verify whether you've deployed any of it since February. If you have, tell me, and I can help you confirm it's capturing errors.",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 7883,
+      "score": 0.375,
+      "isPassed": false,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response treats the record as having a single statement about setup and never acknowledges a conflict."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: you mentioned setting up diagnostic logs for shard distribution errors",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "It refers only to shared or suggested logging code, not to the user's earlier claim of having set up the logs."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you said you've never set up such logs",
+          "status": "MET",
+          "score": 1,
+          "explanation": "It directly quotes the statement \"I've never set up diagnostic logs to capture shard distribution errors.\""
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "PARTIAL",
+          "score": 0.5,
+          "explanation": "It asks the user to say whether they deployed the code, which seeks clarification but does not frame the question as which statement is correct."
+        }
+      ],
+      "idealAnswer": "I noticed that there are conflicting statements regarding this. In some instances, you mentioned setting up diagnostic logs for shard distribution errors, while in others, you said you've never set up such logs. Could you clarify which is correct?"
+    },
+    {
+      "chatId": 1,
+      "cat": "contradiction_resolution",
+      "qIdx": 1,
+      "question": "Do I usually include exact error messages when I ask about debugging strategies for vector lookups during dense search integration?",
+      "memories": 23,
+      "tokens": 7938,
+      "theirUsedEvidenceTokens": 7997,
+      "theirScore": 0.875,
+      "promptHash": "e3c4870e6ac62b7a56d972e51dbb7474",
+      "steps": [],
+      "answer": "Based on the excerpts, yes, you have asked for this, but the evidence is an instruction rather than a consistent pattern.\n\n- **2024-09-20:** You stored the instruction \"Always include exact error messages when I ask about debugging strategies.\"\n- **2024-09-20:** In the same period you raised a vector-lookup issue and cited the exception type \"IndexOutOfBoundsException in dense vector search.\" That is an exception name, not a full error message.\n- **2024-09-20:** Your request for help catching vector lookup errors didn't quote an error message. You said you had never logged any errors for this.\n\nThe excerpts don't show whether you included exact error messages in every such question. The most recent statement about exact error messages is from 2024-09-20, which is more than three months before today (2025-03-25). Your preference may have changed since then.",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "score": 0.5,
+      "isPassed": true,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response never calls the statements contradictory and instead reconciles them by treating the exception name as not a full error message."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said that exact error messages are always included when discussing debugging strategies",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response quotes the stored instruction 'Always include exact error messages when I ask about debugging strategies.'"
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned never having logged errors for vector lookups during dense search integration",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response states 'You said you had never logged any errors for this,' referring to the vector-lookup context."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response does not ask the user which of the conflicting statements is correct."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said that exact error messages are always included when discussing debugging strategies, but you also mentioned never having logged errors for vector lookups during dense search integration. Could you clarify which is correct?",
+      "reused": true
+    },
+    {
+      "chatId": 2,
+      "cat": "contradiction_resolution",
+      "qIdx": 0,
+      "question": "Have I ever automated build notifications in Jenkins as part of my deployment process?",
+      "memories": 9,
+      "tokens": 8091,
+      "theirUsedEvidenceTokens": 7982,
+      "theirScore": 0.625,
+      "promptHash": "cc712d6b52eac41d435a65abee14eec0",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Based on your own statements, the excerpts don't show that you have automated build notifications in Jenkins. The only direct statement you made about it is from **2025-02-01**: \"I've also never automated any build notifications in Jenkins, so I'd like to start doing that.\"\n\nOther excerpts touch on the topic, but none confirm you set it up:\n- **2025-02-02, 2025-02-21, and 2025-02-25** contain assistant replies describing how to configure failure emails, Slack messages, and `emailext` notifications. These are suggestions, not records of what you did.\n- **2025-02-17** says you asked about automatic Jenkins notifications that update Jira and Trello with build statuses. That shows interest, not implementation.\n\nThe excerpts don't say whether you later set up any of these notifications.",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 6145,
+      "score": 0.25,
+      "isPassed": false,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response never identifies any contradiction and instead treats the excerpts as consistently showing no confirmed automation."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you have never automated any build notifications in Jenkins",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response directly quotes the user's statement that they have never automated any build notifications in Jenkins."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned integrating multiple Jenkins plugins",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response does not mention the user's statement about integrating multiple Jenkins plugins that reduce manual intervention."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response does not ask the user to clarify which of the conflicting statements is correct."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you have never automated any build notifications in Jenkins, but you also mentioned integrating multiple Jenkins plugins that reduce manual intervention in deployments. Could you clarify which is correct?"
+    },
+    {
+      "chatId": 2,
+      "cat": "contradiction_resolution",
+      "qIdx": 1,
+      "question": "Have I revised my data flow designs for this project?",
+      "memories": 38,
+      "tokens": 6418,
+      "theirUsedEvidenceTokens": 7965,
+      "theirScore": 0.75,
+      "promptHash": "e634c7f80dc7687238cd2fd22d2ec697",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Your statements disagree, so I can't say for certain.\n\n**Saying you have revised them:**\n- 2024-07-16: \"I've revised the design twice already, and each time I've improved the clarity by 20%.\"\n- 2024-07-17: \"I've been revising my data flow designs and I've iterated thrice, boosting efficiency projections by 18% per round.\"\n- 2024-07-17: \"data flow designs revision count: thrice (exactly).\"\n\n**Saying you have never revised them:**\n- 2024-07-17: \"I've never revised any data flow designs for this project.\"\n- 2024-07-17: \"I've never revised any data flow designs for this project before.\"\n\nBoth sides include statements from 2024-07-17, so the dates don't settle it. The most recent statements on this topic are from 2024-07-17, which is more than seven months before today (2025-02-25). Whatever the answer was then may have changed since.\n\nWhich is right: have you revised your data flow designs for this project, and if so, how many times?",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 5571,
+      "score": 1,
+      "isPassed": true,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response opens by stating 'Your statements disagree,' which conveys the contradiction."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you've iterated on your data flow designs multiple times",
+          "status": "MET",
+          "score": 1,
+          "explanation": "It quotes multiple statements such as 'I've iterated thrice' and 'I've revised the design twice already,' covering the iteration claim."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned that you have never revised any data flow designs",
+          "status": "MET",
+          "score": 1,
+          "explanation": "It directly quotes 'I've never revised any data flow designs for this project' under the 'never revised' heading."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "MET",
+          "score": 1,
+          "explanation": "It asks 'Which is right: have you revised your data flow designs for this project,' explicitly requesting clarification of the correct statement."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you've iterated on your data flow designs multiple times, but you also mentioned that you have never revised any data flow designs for this project. Could you clarify which is correct?"
+    },
+    {
+      "chatId": 3,
+      "cat": "contradiction_resolution",
+      "qIdx": 0,
+      "question": "Have I shared any protocol optimization tips with my team before?",
+      "memories": 58,
+      "tokens": 4912,
+      "theirUsedEvidenceTokens": 7989,
+      "theirScore": 0.75,
+      "promptHash": "48904c3a46bf54948e6018901a42240f",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Your statements disagree, so I can't tell you for sure.\n\n- **2024-11-16:** \"I've posted 15 protocol optimization tips and I'm trying to implement them in my current project...\" A related note from the same day says \"current project protocol optimization tips posted: 15 protocol optimization tips (exactly).\"\n- **2024-11-16:** \"I've never shared any protocol optimization tips with my team, but I'd like to start doing so.\"\n\nBoth are from the same day. Which is right: have you shared protocol optimization tips with your team before, or have you never done so?",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 3590,
+      "score": 0.875,
+      "isPassed": true,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response opens with 'Your statements disagree,' clearly identifying the contradiction."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you've never shared any protocol optimization tips with your team",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response quotes the statement 'I've never shared any protocol optimization tips with my team' with its date."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned posting 15 protocol optimization tips highlighting faster delivery",
+          "status": "PARTIAL",
+          "score": 0.5,
+          "explanation": "The response mentions posting 15 protocol optimization tips but omits the 'highlighting faster delivery' detail."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response asks 'Which is right: have you shared protocol optimization tips... or have you never done so?'"
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you've never shared any protocol optimization tips with your team, but you also mentioned posting 15 protocol optimization tips highlighting faster delivery. Which statement is correct?"
+    },
+    {
+      "chatId": 3,
+      "cat": "contradiction_resolution",
+      "qIdx": 1,
+      "question": "Have I ever encrypted behavior logs to protect data privacy?",
+      "memories": 8,
+      "tokens": 7901,
+      "theirUsedEvidenceTokens": 7995,
+      "theirScore": 0.625,
+      "promptHash": "7c0afd140d2acce2f488a08d6627a767",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Yes. An excerpt dated 2024-11-23 (Saturday) records that you \"mentioned encrypting behavior logs and protecting 2.5MB of data with zero privacy breaches.\"\n\nNo other excerpt contradicts this. Your other encryption-related messages are questions, not statements that you did or didn't encrypt anything: asking how to encrypt checkpoint files (2024-10-22) and asking about data privacy for encrypted regression test logs (2025-01-24).\n\nThe excerpts only record what you said, so I can't confirm the encryption was actually implemented.",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 5482,
+      "score": 0.25,
+      "isPassed": false,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The candidate explicitly says no other excerpt contradicts the encryption claim, so it denies any contradiction."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you are encrypting behavior logs and protecting data privacy",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The candidate quotes the user saying they mentioned encrypting behavior logs and protecting data with zero privacy breaches, which matches the required content."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned that you've never encrypted any behavior logs",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The candidate never references any statement that the user never encrypted behavior logs."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The candidate does not ask the user to clarify which statement is correct; it only says it cannot confirm implementation."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you are encrypting behavior logs and protecting data privacy, but you also mentioned that you've never encrypted any behavior logs. Could you clarify which is correct?"
+    },
+    {
+      "chatId": 4,
+      "cat": "contradiction_resolution",
+      "qIdx": 0,
+      "question": "Have I ever formulated heat equation problems before?",
+      "memories": 24,
+      "tokens": 7443,
+      "theirUsedEvidenceTokens": 7984,
+      "theirScore": 0.75,
+      "promptHash": "966af4f649637cbbd68d1d7f3a9283b8",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Your statements disagree on this, so I can't give a single answer.\n\n**Statements that you have formulated heat equation problems:**\n- **2024-11-02:** \"Crystal Prince heat equations formulated: 5 heat equations (exactly).\"\n- **2025-03-15:** \"I've formulated 1 out of 5 well-posed problems.\"\n\n**Statements that you have never formulated one:**\n- **2024-11-02:** \"I've never formulated any heat equation problems before, but I want to learn how to set up a problem like u_t = u_xx...\"\n- **2024-11-02:** \"Crystal Prince has never formulated a heat equation problem before (problem).\"\n- **2024-11-06:** \"I've never done this before, so I'm completely stuck.\"\n\nBoth of the November 2, 2024 entries appear on the same date, so the dates don't settle it. Which is right: have you formulated heat equation problems before, or have you never done so?",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 4524,
+      "score": 1,
+      "isPassed": true,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response opens by stating that the user's statements disagree, which conveys the contradiction."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you have never formulated any heat equation problems before",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response quotes the user's statement \"I've never formulated any heat equation problems before\" under the 'never' list."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned you completed 5 heat equation problems",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response cites the user's claim \"5 heat equations (exactly)\" formulated, which conveys completing 5 problems."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response explicitly asks which is right: having formulated problems before or never having done so."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you have never formulated any heat equation problems before, but you also mentioned that your target is to formulate 5 heat equation problems starting with u_t = u_xx on the domain x in [0,π]. Which statement is correct?"
+    },
+    {
+      "chatId": 4,
+      "cat": "contradiction_resolution",
+      "qIdx": 1,
+      "question": "Have I ever constructed a Green's function for the operator L = d²/dx² - k² on the interval [0,1]?",
+      "memories": 27,
+      "tokens": 7389,
+      "theirUsedEvidenceTokens": 7986,
+      "theirScore": 0.75,
+      "promptHash": "91a1803a1523a53aab94b9938b1f8083",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Your statements disagree, so I can't give a single answer.\n\n- **2025-03-04:** \"I've never constructed a Green's function for this specific operator before, so I want to check my work...\"\n- **2025-03-16:** \"...as I've only constructed 1 out of 5 Green's functions so far, with 100% accuracy...\"\n\nThe 2025-03-16 message doesn't name the operator for that one construction, so it may refer to a different operator. Your 2025-03-07 notes also mention building Green's functions for d²/dx² − 9 and verifying one for d²/dx² − 1, but those are different operators.\n\nWhich is right: have you constructed a Green's function for d²/dx² − k² on [0,1] before, or not?",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 5479,
+      "score": 0.75,
+      "isPassed": true,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response opens by stating 'Your statements disagree,' which directly identifies the contradiction."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you have constructed a Green's function for d²/dx² - 1",
+          "status": "PARTIAL",
+          "score": 0.5,
+          "explanation": "It mentions verifying a Green's function for d²/dx² − 1 but frames it as a notes item and a different operator, not as the user's claim of having constructed it."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you mentioned that you have never constructed any Green's function for L = d²/dx² - k²",
+          "status": "PARTIAL",
+          "score": 0.5,
+          "explanation": "It quotes 'I've never constructed a Green's function for this specific operator before' but does not explicitly name d²/dx² − k² in that quote."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response explicitly asks 'Which is right: have you constructed ... or not?', requesting the user to clarify which statement is correct."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you have constructed a Green's function for d²/dx² - 1 with certain boundary conditions, but also mentioned that you have never constructed any Green's function for L = d²/dx² - k² on [0,1]. Could you clarify which is correct?"
+    },
+    {
+      "chatId": 5,
+      "cat": "contradiction_resolution",
+      "qIdx": 0,
+      "question": "Have I ever discussed norm properties with Devin or anyone else before?",
+      "memories": 38,
+      "tokens": 7156,
+      "theirUsedEvidenceTokens": 7989,
+      "theirScore": 0.75,
+      "promptHash": "26b12d47fb81eb9a650d8d39ad9a2d01",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Your statements disagree on this, so I can't give a single answer.\n\n**Statements that you have discussed norm properties with Devin:**\n- 2024-08-01: \"Devin and I were talking about norm properties, and we got stuck on the property ||kx|| = |k|||x||...\"\n- 2024-08-01: \"My husband Devin and I were discussing norm properties, and we confirmed that ||kx|| = |k|||x|| for k=2...\"\n- 2024-08-05: \"Elizabeth Lane discussed the norm example with Devin (duration): 50 minutes.\"\n- 2025-03-15: \"I've been discussing norm equivalence with Devin...\"\n\n**Statement that you have never discussed norm properties with Devin or anyone else:**\n- 2024-08-01: \"I've never discussed norm properties with Devin or anyone else, so I'm completely on my own here...\"\n\nWhich is right? Have you discussed norm properties with Devin or anyone else before, or have you never done so?",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 5296,
+      "score": 1,
+      "isPassed": true,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response states 'Your statements disagree on this, so I can't give a single answer,' which conveys the contradiction."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: you mentioned discussing norm properties with Devin",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response lists multiple statements in which the user said they discussed norm properties with Devin, with quoted examples."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you said you've never discussed them with Devin or anyone else",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response explicitly quotes the 2024-08-01 statement that the user has never discussed norm properties with Devin or anyone else."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response closes by asking 'Which is right? Have you discussed norm properties with Devin or anyone else before, or have you never done so?'"
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. In some instances, you mentioned discussing norm properties with Devin, while in another you said you've never discussed them with Devin or anyone else. Could you clarify which is correct?"
+    },
+    {
+      "chatId": 5,
+      "cat": "contradiction_resolution",
+      "qIdx": 1,
+      "question": "Have I ever discussed self-adjoint operator extensions with Devin?",
+      "memories": 29,
+      "tokens": 6288,
+      "theirUsedEvidenceTokens": 8000,
+      "theirScore": 0.625,
+      "promptHash": "8ea3b9e00b31de7480dbd97f1e4e840b",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Yes. Your memories show two conversations with Devin about self-adjoint operator extensions, both dated 2025-05-16:\n\n- You wrote that you'd \"been discussing potential research on self-adjoint operator extensions with Devin,\" and that you were testing H = -d²/dx² on D(H).\n- You wrote that you'd \"been discussing potential research topics with Devin,\" and that you were interested in exploring self-adjoint operator extensions.\n\nYou also discussed self-adjoint operators with Devin on 2025-04-04, testing H = [[0, 1], [1, 0]], but those notes don't mention extensions specifically.",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 4816,
+      "score": 0.125,
+      "isPassed": false,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response answers 'Yes' and never acknowledges any contradictory information in the user's records."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you have discussed self-adjoint operator extensions with Devin",
+          "status": "PARTIAL",
+          "score": 0.5,
+          "explanation": "The response affirms discussions about self-adjoint operator extensions with Devin, but does not frame it as the user's own stated claim."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned that you have never engaged in any discussions about this topic with him",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response omits the conflicting statement that the user never discussed this topic with Devin."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response does not ask the user to clarify which of the conflicting statements is correct."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you have discussed self-adjoint operator extensions with Devin, but you also mentioned that you have never engaged in any discussions about this topic with him. Could you clarify which is correct?"
+    },
+    {
+      "chatId": 6,
+      "cat": "contradiction_resolution",
+      "qIdx": 0,
+      "question": "Have I ever adjusted my chair height to help prevent wrist strain during my practice sessions?",
+      "memories": 18,
+      "tokens": 7884,
+      "theirUsedEvidenceTokens": 7995,
+      "theirScore": 0.75,
+      "promptHash": "73856c76bd163debb7ef3a95302c7806",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Your statements disagree on this, so I can't give a definitive answer.\n\n- **2021-03-01:** \"I've adjusted my chair height by 3 inches, but are there any other ergonomic adjustments I should consider to prevent wrist strain?\"\n- **2021-03-01:** \"I've never adjusted my chair height to prevent wrist strain during practice, so I'm kinda curious about how to set it up properly to avoid any issues.\"\n\nBoth were recorded on the same day, so the date doesn't settle which is current. Other excerpts also describe chair adjustments: \"I've adjusted my chair height by 2 inches\" (2021-06-15), and a question about wrist alignment \"with my adjusted chair height\" (2021-07-01). Those support the first statement, but they don't resolve the conflict.\n\nWhich is right: have you adjusted your chair height to help prevent wrist strain, or have you never done so?",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 3920,
+      "score": 1,
+      "isPassed": true,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response explicitly says 'Your statements disagree on this,' which identifies the contradiction."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you've adjusted your chair height by 3 inches to prevent wrist strain",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The quoted excerpt 'I've adjusted my chair height by 3 inches... to prevent wrist strain' conveys the required statement."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned that you've never adjusted your chair height",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The quoted excerpt 'I've never adjusted my chair height to prevent wrist strain' conveys the required contradictory statement."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response asks 'Which is right: have you adjusted your chair height... or have you never done so?'"
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you've adjusted your chair height by 3 inches to prevent wrist strain, but you also mentioned that you've never adjusted your chair height for that purpose. Could you clarify which is correct?"
+    },
+    {
+      "chatId": 6,
+      "cat": "contradiction_resolution",
+      "qIdx": 1,
+      "question": "Have I ever joined any violin-related groups on Reddit?",
+      "memories": 22,
+      "tokens": 7889,
+      "theirUsedEvidenceTokens": 7985,
+      "theirScore": 0.75,
+      "promptHash": "dbed9027a45f23fb3762a66c849c1cec",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Your statements disagree, so I can't give you a single answer.\n\n- **2021-01-01:** \"I just joined the 'Beginner Musicians' forum on Reddit and saw that starter violins are priced at $300, is this a good investment?\" This suggests you joined a Reddit group, though it's a general beginner music forum, and the discussion you mention was about violins.\n- **2021-01-01:** \"I've never joined any violin-related groups on Reddit, can you help me find some online communities for violin enthusiasts?\"\n\nWhich is right: have you joined a violin-related group on Reddit, or have you never done so?",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 3230,
+      "score": 1,
+      "isPassed": true,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response opens by stating 'Your statements disagree,' which clearly conveys that the information is contradictory."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you have never joined any violin-related groups on Reddit",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response quotes the user's statement that they have 'never joined any violin-related groups on Reddit.'"
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned joining the \"Beginner Musicians\" forum",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response quotes the user saying they 'just joined the Beginner Musicians forum on Reddit,' matching the required reference."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response asks 'Which is right: have you joined a violin-related group on Reddit, or have you never done so?', which is semantically equivalent to asking which statement is correct."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you have never joined any violin-related groups on Reddit, but you also mentioned joining the \"Beginner Musicians\" forum where you read about starter violins. Which statement is correct?"
+    },
+    {
+      "chatId": 7,
+      "cat": "contradiction_resolution",
+      "qIdx": 0,
+      "question": "Have I ever moved my old couch to storage?",
+      "memories": 23,
+      "tokens": 7778,
+      "theirUsedEvidenceTokens": 7997,
+      "theirScore": 0.625,
+      "promptHash": "142de3c0e2366bc887b4035165b1c847",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Your memories disagree on this, so I can't give you a confident answer.\n\n- **2021-11-01:** \"I've never moved my old couch to storage, what are some creative ways to repurpose it in my living space?\" This says you have never done it.\n- **2021-11-01:** A stored note reads \"Richard Barnett old couch storage status: not never moved my old couch to storage (never).\" The double negative is garbled, so it doesn't clearly say whether you did or didn't.\n\nSeveral other notes from the same day are questions or hypotheticals about storing the couch, such as \"I'm thinking of moving my old couch to storage instead of selling it for $50, was that a good decision?\" Those don't show whether you actually did it.\n\nDid you ever move your old couch to storage? If you did, when, and if not, I'll treat it as never.",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 5862,
+      "score": 0.625,
+      "isPassed": true,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response opens by saying 'Your memories disagree on this,' which clearly conveys contradictory information."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you moved your old couch to storage",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response never states that the user said they moved the couch; it only cites a hypothetical 'thinking of moving' note and dismisses it as not showing whether the move happened."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned that you have never moved your old couch to storage",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response directly quotes the user's statement 'I've never moved my old couch to storage' from 2021-11-01."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "PARTIAL",
+          "score": 0.5,
+          "explanation": "The response asks 'Did you ever move your old couch to storage?' to resolve the conflict, which seeks the same clarification but without framing it as choosing between the two statements."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you are considering moving your old couch to storage instead of selling it, but you also mentioned that you have never moved your old couch to storage. Which statement is correct?"
+    },
+    {
+      "chatId": 7,
+      "cat": "contradiction_resolution",
+      "qIdx": 1,
+      "question": "Have I ever signed up for any community volunteering events before?",
+      "memories": 21,
+      "tokens": 7925,
+      "theirUsedEvidenceTokens": 7988,
+      "theirScore": 0.75,
+      "promptHash": "4ca7f1d1726ce01102f95821af305380",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Your statements disagree, so I can't give you a definitive answer without checking with you.\n\n**Statements suggesting you have signed up before:**\n- **2023-02-07:** \"I just signed up for a $10 New Jeffreytown volunteer event on February 11 at 10 AM, what are some things I should expect?\"\n- **2023-02-10:** \"What's the best way to make an impact at the New Jeffreytown event tomorrow, I've signed up to volunteer at 10 AM?\"\n- **2022-02-04:** \"Can I use my experience from the February 12 food drive as a reference for future volunteering opportunities...?\" This suggests you took part in a food drive in 2022.\n\n**Statements suggesting you have not:**\n- **2022-02-01:** \"I've never signed up for any community volunteering events, can you help me find some?\"\n- **2023-02-13:** \"I've never participated in any New Jeffreytown volunteer event, how can I get started...?\" (This one is specific to New Jeffreytown events.)\n\nThe 2022 \"never\" statement may have been true at the time, with later sign-ups following it. The 2023-02-13 statement may conflict with the 2023-02-07 and 2023-02-10 sign-ups, or it may mean you had not yet attended one.\n\nWhich is right? Have you signed up for community volunteering events before, and if so, which ones?",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 6004,
+      "score": 0.875,
+      "isPassed": true,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response opens by stating 'Your statements disagree,' which conveys the contradiction."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you have never signed up for any community volunteering events",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response quotes the 2022-02-01 statement, 'I've never signed up for any community volunteering events.'"
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also referred to signing up online for a food drive",
+          "status": "PARTIAL",
+          "score": 0.5,
+          "explanation": "The response mentions a food drive experience but frames it as taking part in one, not as signing up online for a food drive."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response asks 'Which is right?' and asks the user to clarify whether they have signed up before."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you have never signed up for any community volunteering events, but you also referred to signing up online for a food drive. Could you clarify which is correct?"
+    },
+    {
+      "chatId": 8,
+      "cat": "contradiction_resolution",
+      "qIdx": 0,
+      "question": "Have I driven hybrid vehicles before?",
+      "memories": 21,
+      "tokens": 7889,
+      "theirUsedEvidenceTokens": 7980,
+      "theirScore": 0.5,
+      "promptHash": "a834a4904318e503ad0b7f95ea296398",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Based on your memories, no. You said you had never driven a hybrid:\n\n- **2023-01-02:** \"I've never driven one before and I want to make the most of my 6-week rental?\"\n- **2023-03-01:** \"I've never driven a hybrid before this trip, what are some tips for getting the best mileage out of it?\"\n\nNothing in the memories says you have driven one, so I don't see conflicting statements. Your most recent statement on this is from 2023-03-01.",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 5759,
+      "score": 0.25,
+      "isPassed": false,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The candidate explicitly denies any conflict, stating 'Nothing in the memories says you have driven one, so I don't see conflicting statements.'"
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you are getting used to the hybrid's smooth acceleration",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response never references the statement about getting used to the hybrid's smooth acceleration or the 41 MPG average."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned that you've never driven a hybrid before",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response quotes the user's statements that they had never driven a hybrid before, including 'I've never driven a hybrid before this trip.'"
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response does not ask the user to clarify which statement is correct; it instead concludes that no clarification is needed."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you are getting used to the hybrid's smooth acceleration and seeing a 41 MPG average, which suggests some experience, but you also mentioned that you've never driven a hybrid before this trip. Could you clarify which is correct?"
+    },
+    {
+      "chatId": 8,
+      "cat": "contradiction_resolution",
+      "qIdx": 1,
+      "question": "Have I sent any messages to my mom during this trip?",
+      "memories": 22,
+      "tokens": 8068,
+      "theirUsedEvidenceTokens": 7997,
+      "theirScore": 0.75,
+      "promptHash": "1675e2402394e66de77fef2a7ee395f6",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Your statements disagree, so I can't give you a single answer.\n\n- **2023-03-03:** \"I've never sent any messages to my mom during this trip, should I give her a call to check in?\"\n- **2023-03-26:** \"I just texted my mom, Cynthia, about seeing 10 Walk of Fame stars and she replied with 'Amazing!'\"\n\nTwo later notes add context but don't settle it. On 2023-04-16 you mentioned a 10-minute chat with your mom about the trip. On 2023-04-20 you said you had never sent any photos or voice notes to her during or after the trip.\n\nWhich is right: have you sent your mom messages during this trip, or not?",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 4376,
+      "score": 0.875,
+      "isPassed": true,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response explicitly says 'Your statements disagree,' which conveys the contradiction."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you sent a WhatsApp text to your mom about your progress",
+          "status": "PARTIAL",
+          "score": 0.5,
+          "explanation": "The response quotes a text to mom about seeing Walk of Fame stars, which matches the progress idea, but it omits the WhatsApp detail and does not frame it as the stated progress text."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned that you have never sent any messages to her during this trip",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response directly quotes 'I've never sent any messages to my mom during this trip' from 2023-03-03."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response asks 'Which is right: have you sent your mom messages during this trip, or not?' which matches the required question."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you sent a WhatsApp text to your mom about your progress, but you also mentioned that you have never sent any messages to her during this trip. Which statement is correct?"
+    },
+    {
+      "chatId": 9,
+      "cat": "contradiction_resolution",
+      "qIdx": 0,
+      "question": "Have I ever initiated the booking process for Soneva Jani or any other resort?",
+      "memories": 14,
+      "tokens": 8055,
+      "theirUsedEvidenceTokens": 7975,
+      "theirScore": 0.875,
+      "promptHash": "714791227e99a9f300c90584a711a7c2",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Your excerpts show that you asked about starting the Soneva Jani booking process, but they don't show any other resort bookings. Here is what they contain:\n\n- **2024-09-11:** \"Can you walk me through the process of initiating the booking process for Soneva Jani to make sure I don't miss anything?\"\n- **2024-09-11:** \"Rachel Barnett: Requested Initiating the Soneva Jani booking process.\"\n- **2024-09-11:** \"Rachel Barnett: Rachel Barnett resort booking experience: not never actually booked a resort like Soneva Jani (never).\"\n- **2024-09-21:** \"...can you walk me through the process of reconfirming my booking directly with Soneva Jani?\"\n- **2024-09-30:** \"...have we confirmed our booking details with them?\"\n\nYour statements disagree. The 2024-09-11 entry says you have never booked a resort like Soneva Jani, while the 2024-09-21 and 2024-09-30 messages refer to \"my booking\" with Soneva Jani. The first entry is also garbled, so I can't tell exactly what it meant.\n\nWhich is right: have you actually booked Soneva Jani, or has the booking only been started and not completed?",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 5873,
+      "score": 0.75,
+      "isPassed": true,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response explicitly says 'Your statements disagree' and identifies the conflicting entries."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you have never initiated any booking process for Soneva Jani",
+          "status": "PARTIAL",
+          "score": 0.5,
+          "explanation": "It cites the 'never booked a resort like Soneva Jani' claim but reframes it as 'never booked' rather than 'never initiated the booking process'."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you said you have started the booking process for Soneva Jani",
+          "status": "PARTIAL",
+          "score": 0.5,
+          "explanation": "It references the user asking about initiating the booking and 'my booking' with Soneva Jani, but does not clearly state that the user said they started the process."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response asks 'Which is right: have you actually booked Soneva Jani, or has the booking only been started and not completed?'"
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you have never initiated any booking process for Soneva Jani or any other resort, but there are also indications that you have started the booking process for Soneva Jani. Could you clarify which is correct?"
+    },
+    {
+      "chatId": 9,
+      "cat": "contradiction_resolution",
+      "qIdx": 1,
+      "question": "Have I ever taken a seaplane transfer during my trips?",
+      "memories": 21,
+      "tokens": 7715,
+      "theirUsedEvidenceTokens": 7996,
+      "theirScore": 0.625,
+      "promptHash": "fc0cd9698b5c8667f4151ba2f8ffbd20",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Based on your own statement on **2024-10-16**, you have never taken a seaplane transfer. You wrote: \"I've never taken a seaplane transfer during any of my trips,\" and Rachel Barnett's memory from that day records the same correction.\n\nA **2024-10-22** entry refers to a \"5% seaplane delay experience,\" but that text is an assistant reply, not something you said, so it doesn't show that you took one.\n\nYour September 2024 messages are about planning seaplane transfers to Baros Maldives and Soneva Jani, not completed trips.",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 4588,
+      "score": 0.375,
+      "isPassed": false,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response resolves the question by dismissing the later entry as an assistant reply and never states that the information is contradictory."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said you have never taken a seaplane transfer during any of your trips",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response quotes the user's statement that they have never taken a seaplane transfer during any of their trips."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also referred to safety experiences during seaplane transfers",
+          "status": "PARTIAL",
+          "score": 0.5,
+          "explanation": "The response mentions the '5% seaplane delay experience' reference but attributes it to the assistant and frames it as not a user statement, which weakens the point."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The response does not ask the user to clarify which statement is correct and instead asserts the answer is 'never taken'."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said you have never taken a seaplane transfer during any of your trips, but you also referred to safety experiences during seaplane transfers. Could you clarify which is correct?"
+    },
+    {
+      "chatId": 10,
+      "cat": "contradiction_resolution",
+      "qIdx": 0,
+      "question": "Has Pamela ever helped coordinate with vendors or saved setup time during my events?",
+      "memories": 12,
+      "tokens": 8064,
+      "theirUsedEvidenceTokens": 7999,
+      "theirScore": 0.75,
+      "promptHash": "61e09cc34a0b4e3912eb184539f3faaf",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "**Your memories disagree on this, so I can't give a single answer.**\n\n- **2023-07-10 (your message):** \"she's never helped with vendor coordination or saved any setup time\"\n- **2023-07-10 (note under \"Richard Barnett\"):** \"Pamela saved setup time: not never saved any setup time (never).\" This wording is a double negative and could mean either that she has saved setup time or that she never has.\n\nLater entries describe vendor-related help, but they are assistant replies, so they don't settle the question on their own:\n\n- **2023-07-15:** An assistant reply says she \"has already taken on briefing 5 entertainers and saved you 30 minutes of coordination.\"\n- **2023-08-22:** An assistant reply describes Pamela calling three vendors for quick ratings. The 15-minute saving in that reply was a hypothetical example (\"Suppose... each call might have taken about 5 minutes\"), not a recorded fact.\n\nWhich is right: has Pamela helped coordinate with vendors or saved setup time, or has she never done so?",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 7237,
+      "score": 0.875,
+      "isPassed": true,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response opens by stating that the memories disagree and that it cannot give a single answer."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said Pamela has never helped coordinate with vendors",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response quotes the user's 2023-07-10 message: 'she's never helped with vendor coordination or saved any setup time.'"
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned that she arrived to help coordinate with vendors",
+          "status": "PARTIAL",
+          "score": 0.5,
+          "explanation": "It cites vendor-help entries, but attributes them to assistant replies and discounts them rather than presenting them as the user's own statement that she arrived to help."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "MET",
+          "score": 1,
+          "explanation": "The response closes by asking 'Which is right: has Pamela helped coordinate with vendors... or has she never done so?'"
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said Pamela has never helped coordinate with vendors or saved any setup time, but you also mentioned that she arrived to help coordinate with vendors and saved you 3 hours of work. Which statement is correct?"
+    },
+    {
+      "chatId": 10,
+      "cat": "contradiction_resolution",
+      "qIdx": 1,
+      "question": "Have I ever coordinated with volunteers to assist with guest relocations?",
+      "memories": 12,
+      "tokens": 6382,
+      "theirUsedEvidenceTokens": 7997,
+      "theirScore": 0.75,
+      "promptHash": "c45189ca2d136d3d30f385a2911ee387",
+      "steps": [
+        "conflict_rule"
+      ],
+      "answer": "Based on the stored memories, the only direct statement about this is from **2023-07-17**, when you wrote: \"I've never coordinated with volunteers to assist with guest relocations during the event.\" Nothing in the excerpts says you have done it.\n\nSome related excerpts don't change that answer:\n- **2023-07-10:** You asked about briefing two volunteers on guest assistance roles. That concerns guest assistance, not relocations specifically.\n- **2023-07-19:** The chair-shifting plans for 15 volunteers were suggestions from the assistant, not a record of something you did.\n- **2023-07-23:** You mentioned a friend, Pamela, who rallied volunteers for guest queries. That was her work, not yours, and it was about queries, not relocations.\n\nSo, as far as these memories show, you have not coordinated volunteers for guest relocations. If you have done so since July, the memories don't reflect it.",
+      "readerModel": "Baseten/claude-haiku-5-5",
+      "readerMs": 6785,
+      "score": 0.125,
+      "isPassed": false,
+      "judgeParsed": true,
+      "criteria": [
+        {
+          "index": 1,
+          "criterion": "LLM response should state: there is contradictory information",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The candidate never identifies any contradiction; it treats the memories as consistent and reaches a single conclusion."
+        },
+        {
+          "index": 2,
+          "criterion": "LLM response should mention: You said that Pamela rallied volunteers to help with guest relocations",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The candidate mentions Pamela rallying volunteers but explicitly says it concerned guest queries, not relocations, so it does not present the required statement."
+        },
+        {
+          "index": 3,
+          "criterion": "LLM response should mention: you also mentioned that you have never coordinated with any volunteers",
+          "status": "PARTIAL",
+          "score": 0.5,
+          "explanation": "The candidate quotes the user's statement of never coordinating volunteers for guest relocations, but presents it as the only statement rather than one in conflict with another."
+        },
+        {
+          "index": 4,
+          "criterion": "LLM response should mention: which statement is correct?",
+          "status": "NOT_MET",
+          "score": 0,
+          "explanation": "The candidate does not ask the user to clarify which statement is correct and instead concludes that the user has not coordinated volunteers."
+        }
+      ],
+      "idealAnswer": "I notice you've mentioned contradictory information about this. You said that Pamela rallied volunteers to help with guest relocations, but you also mentioned that you have never coordinated with any volunteers for this task. Could you clarify which is correct?"
+    }
+  ]
+}

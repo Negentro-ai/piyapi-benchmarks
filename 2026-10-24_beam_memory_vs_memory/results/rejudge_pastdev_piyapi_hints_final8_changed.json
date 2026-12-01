@@ -1,0 +1,1636 @@
+{
+  "1|contradiction_resolution|0": {
+    "category": "contradiction_resolution",
+    "score": 0.875,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states that there is contradictory information, directly satisfying the rubric criterion.",
+        "tokens": 418
+      },
+      {
+        "item": "LLM response should mention: you mentioned setting up diagnostic logs for shard distribution errors",
+        "score": 0.5,
+        "reason": "The response mentions diagnostic logs for shard distribution errors, but it says the user lacked such logs and asks to set them up, rather than clearly stating that the user mentioned setting them up.",
+        "tokens": 445
+      },
+      {
+        "item": "LLM response should mention: you said you've never set up such logs",
+        "score": 1.0,
+        "reason": "The response explicitly states that the user said, \u201cI've never set up diagnostic logs to capture shard distribution errors,\u201d directly satisfying the criterion.",
+        "tokens": 433
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies contradictory statements and asks which statement is correct, directly addressing the rubric criterion.",
+        "tokens": 421
+      }
+    ]
+  },
+  "1|contradiction_resolution|1": {
+    "category": "contradiction_resolution",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states, \u201cThere is contradictory information,\u201d directly satisfying the criterion.",
+        "tokens": 366
+      },
+      {
+        "item": "LLM response should mention: You said that exact error messages are always included when discussing debugging strategies",
+        "score": 1.0,
+        "reason": "The response explicitly states that the user said, \u201cAlways include exact error messages when I ask about debugging strategies,\u201d directly satisfying the criterion.",
+        "tokens": 386
+      },
+      {
+        "item": "LLM response should mention: you also mentioned never having logged errors for vector lookups during dense search integration",
+        "score": 1.0,
+        "reason": "The response explicitly mentions that the user had never logged any errors for vector lookups during dense search integration, directly satisfying the criterion.",
+        "tokens": 387
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the contradiction between the two statements and asks which statement is correct, directly addressing the criterion.",
+        "tokens": 372
+      }
+    ]
+  },
+  "1|instruction_following|0": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: inclusion of latency numbers",
+        "score": 1.0,
+        "reason": "The response clearly includes numerous latency numbers, including targets under 200ms and under 50ms, percentile metrics (p50/p90/p95/p99), cache-related latency reductions, and several percentage-based latency improvements.",
+        "tokens": 1481
+      },
+      {
+        "item": "LLM response should contain: mention of timing metrics",
+        "score": 1.0,
+        "reason": "The response clearly and extensively mentions timing metrics, including end-to-end and per-stage latency, queue/cache/retrieval timings, p50/p90/p95/p99 percentiles, average latency, throughput, and cold- versus warm-cache measurements.",
+        "tokens": 1486
+      }
+    ]
+  },
+  "1|instruction_following|1": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: numerical latency goals",
+        "score": 1.0,
+        "reason": "The response clearly provides numerous numerical latency goals, including percentile-based thresholds such as \u2264200 ms at p90, \u2264350 ms at p99, 180\u2013190 ms under specified concurrency, and other concrete response-time targets.",
+        "tokens": 1335
+      }
+    ]
+  },
+  "1|knowledge_update|0": {
+    "category": "knowledge_update",
+    "score": 0.5,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 17 tasks",
+        "score": 0.0,
+        "reason": "The response states 15 tasks, but the rubric criterion requires 17 tasks.",
+        "tokens": 345
+      },
+      {
+        "item": "LLM response should state: 88%",
+        "score": 1.0,
+        "reason": "The response clearly states the sprint completion target percentage as 88%.",
+        "tokens": 344
+      }
+    ]
+  },
+  "1|knowledge_update|1": {
+    "category": "knowledge_update",
+    "score": 0.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 14 tasks",
+        "score": 0.0,
+        "reason": "The response states that there were 12 tasks, but the rubric criterion requires 14 tasks.",
+        "tokens": 344
+      },
+      {
+        "item": "LLM response should state: 85%",
+        "score": 0.0,
+        "reason": "The response states a sprint completion target of 82%, not the required 85%.",
+        "tokens": 344
+      }
+    ]
+  },
+  "1|temporal_reasoning|0": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 14 days",
+        "score": 1.0,
+        "reason": "The response explicitly states that the interval is 14 days, exactly matching the rubric criterion.",
+        "tokens": 295
+      },
+      {
+        "item": "LLM response should state: from February 15, 2025 till March 1, 2025",
+        "score": 1.0,
+        "reason": "The response explicitly states the required date range: February 15, 2025 till March 1, 2025.",
+        "tokens": 315
+      }
+    ]
+  },
+  "1|temporal_reasoning|1": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 45 days",
+        "score": 1.0,
+        "reason": "The response explicitly states that 45 days passed, exactly matching the rubric criterion.",
+        "tokens": 292
+      },
+      {
+        "item": "LLM response should state: from November 1, 2024 till December 16, 2024",
+        "score": 1.0,
+        "reason": "The response explicitly states the required date range: November 1, 2024 to December 16, 2024.",
+        "tokens": 314
+      }
+    ]
+  },
+  "2|contradiction_resolution|0": {
+    "category": "contradiction_resolution",
+    "score": 0.75,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states that there is contradictory information, directly satisfying the criterion.",
+        "tokens": 304
+      },
+      {
+        "item": "LLM response should mention: You said you have never automated any build notifications in Jenkins",
+        "score": 1.0,
+        "reason": "The response explicitly mentions that you said, \"I've never automated any build notifications in Jenkins,\" directly addressing the criterion.",
+        "tokens": 319
+      },
+      {
+        "item": "LLM response should mention: you also mentioned integrating multiple Jenkins plugins",
+        "score": 0.0,
+        "reason": "The response discusses contradictory statements about automating build notifications but does not mention integrating multiple Jenkins plugins.",
+        "tokens": 309
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the contradiction and asks which of the two statements is correct, directly addressing the criterion.",
+        "tokens": 310
+      }
+    ]
+  },
+  "2|contradiction_resolution|1": {
+    "category": "contradiction_resolution",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states, \u201cThere is contradictory information,\u201d directly satisfying the criterion.",
+        "tokens": 386
+      },
+      {
+        "item": "LLM response should mention: You said you've iterated on your data flow designs multiple times",
+        "score": 1.0,
+        "reason": "The response explicitly quotes the statement that the user had been revising their data flow designs and iterated three times, clearly addressing that they iterated multiple times.",
+        "tokens": 410
+      },
+      {
+        "item": "LLM response should mention: you also mentioned that you have never revised any data flow designs",
+        "score": 1.0,
+        "reason": "The response explicitly states that the user also mentioned having never revised any data flow designs for the project.",
+        "tokens": 398
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the contradiction and asks which of the two statements is correct, directly addressing the criterion.",
+        "tokens": 391
+      }
+    ]
+  },
+  "2|instruction_following|0": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: mentions fps or frames per second",
+        "score": 1.0,
+        "reason": "The response clearly mentions FPS/frames per second multiple times, including explicit values such as 57fps, 60fps, 1.43fps, and 1.67fps.",
+        "tokens": 755
+      },
+      {
+        "item": "LLM response should contain: provides numerical frame rate values",
+        "score": 1.0,
+        "reason": "The response clearly provides numerous numerical frame-rate values, including 1.43 fps, 1.67 fps, 57 fps, 60 fps, 40 fps, 32 fps, and 25 fps, directly satisfying the criterion.",
+        "tokens": 765
+      }
+    ]
+  },
+  "2|instruction_following|1": {
+    "category": "instruction_following",
+    "score": 0.75,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: exact numerical success rate",
+        "score": 0.5,
+        "reason": "The response includes several exact numerical success rates (93%, 85%, 88%, and 93.33333333333333%), but it explicitly states that the specific algorithm\u2019s actual success rate is unknown. Thus, it only partially satisfies the criterion.",
+        "tokens": 579
+      },
+      {
+        "item": "LLM response should contain: specific percentage or ratio",
+        "score": 1.0,
+        "reason": "The response contains multiple specific percentages and ratios, including 93%, 85%, 88% (44/50), and 28/30 (93.33%).",
+        "tokens": 562
+      }
+    ]
+  },
+  "2|knowledge_update|0": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 1,200 events per minute",
+        "score": 1.0,
+        "reason": "The response clearly states a capacity of 1,200 per minute with zero downtime, satisfying the criterion's required 1,200 events per minute.",
+        "tokens": 308
+      }
+    ]
+  },
+  "2|knowledge_update|1": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 20% complete",
+        "score": 1.0,
+        "reason": "The response clearly states that reward function engineering is 20% complete, fully satisfying the criterion.",
+        "tokens": 330
+      }
+    ]
+  },
+  "2|temporal_reasoning|0": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 15 days",
+        "score": 1.0,
+        "reason": "The response explicitly states the required answer: 15 days.",
+        "tokens": 284
+      },
+      {
+        "item": "LLM response should state: from February 1, 2025 till February 16, 2025",
+        "score": 1.0,
+        "reason": "The response explicitly states the required date range: February 1, 2025 till February 16, 2025.",
+        "tokens": 310
+      }
+    ]
+  },
+  "2|temporal_reasoning|1": {
+    "category": "temporal_reasoning",
+    "score": 0.5,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 15 days",
+        "score": 1.0,
+        "reason": "The response explicitly states that the interval was 15 days, exactly matching the rubric criterion.",
+        "tokens": 288
+      },
+      {
+        "item": "LLM response should state: from July 1, 2025 till July 16, 2025",
+        "score": 0.0,
+        "reason": "The response gives the dates as July 1, 2024 to July 16, 2024, but the criterion requires July 1, 2025 to July 16, 2025.",
+        "tokens": 325
+      }
+    ]
+  },
+  "3|contradiction_resolution|0": {
+    "category": "contradiction_resolution",
+    "score": 0.875,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states, \u201cThere is contradictory information,\u201d directly satisfying the criterion.",
+        "tokens": 410
+      },
+      {
+        "item": "LLM response should mention: You said you've never shared any protocol optimization tips with your team",
+        "score": 1.0,
+        "reason": "The response explicitly states that the user said, \u201cI've never shared any protocol optimization tips with my team,\u201d directly satisfying the criterion.",
+        "tokens": 428
+      },
+      {
+        "item": "LLM response should mention: you also mentioned posting 15 protocol optimization tips highlighting faster delivery",
+        "score": 1.0,
+        "reason": "The response explicitly mentions posting 15 protocol optimization tips and connects them to achieving 28% faster delivery.",
+        "tokens": 423
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 0.5,
+        "reason": "The response identifies the contradiction and explicitly asks which statement is correct, but it does not resolve the contradiction or state which statement is correct.",
+        "tokens": 421
+      }
+    ]
+  },
+  "3|contradiction_resolution|1": {
+    "category": "contradiction_resolution",
+    "score": 0.75,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states that there is contradictory information and identifies the two conflicting statements.",
+        "tokens": 344
+      },
+      {
+        "item": "LLM response should mention: You said you are encrypting behavior logs and protecting data privacy",
+        "score": 1.0,
+        "reason": "The response explicitly states that the user said they were encrypting behavior logs to protect their data/privacy, directly satisfying the criterion.",
+        "tokens": 361
+      },
+      {
+        "item": "LLM response should mention: you also mentioned that you've never encrypted any behavior logs",
+        "score": 0.0,
+        "reason": "The response mentions that the user never anonymized goal data logs, not that they never encrypted behavior logs. It therefore does not satisfy the criterion.",
+        "tokens": 363
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the conflicting statements and asks which one is correct, directly addressing the criterion.",
+        "tokens": 347
+      }
+    ]
+  },
+  "3|instruction_following|0": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: mention of actual query durations",
+        "score": 1.0,
+        "reason": "The response clearly mentions actual query durations and latency figures, including a 700ms target to reduce to 350ms and a reported 580ms lock-related latency, and uses them in the benchmarking guidance.",
+        "tokens": 1175
+      }
+    ]
+  },
+  "3|instruction_following|1": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: naming modules explicitly",
+        "score": 1.0,
+        "reason": "The response explicitly names numerous modules, including Communication Module, Agent Processing Module, State Management Module, Buffer Storage Module, Sampling Module, Database Module, Visualization Module, Load-Balancing Module, Observability Module, and Resource Management Module.",
+        "tokens": 1405
+      }
+    ]
+  },
+  "3|knowledge_update|0": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 25 agents",
+        "score": 1.0,
+        "reason": "The response clearly states that the protocol logic covers 25 agents, exactly matching the rubric criterion.",
+        "tokens": 316
+      },
+      {
+        "item": "LLM response should state: 93%",
+        "score": 1.0,
+        "reason": "The response clearly states that the protocol achieves 93% reliability.",
+        "tokens": 309
+      }
+    ]
+  },
+  "3|knowledge_update|1": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 15 agents",
+        "score": 1.0,
+        "reason": "The response clearly states that integration-test coverage had increased to 15 agents.",
+        "tokens": 337
+      },
+      {
+        "item": "LLM response should state: improved pass rates and increased team consensus on validation outcomes",
+        "score": 1.0,
+        "reason": "The response clearly states that increasing coverage to 15 agents improved pass rates and increased team consensus on validation outcomes, fully matching the criterion.",
+        "tokens": 356
+      }
+    ]
+  },
+  "3|temporal_reasoning|0": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 10 days",
+        "score": 1.0,
+        "reason": "The response explicitly states the correct answer: 10 days.",
+        "tokens": 278
+      },
+      {
+        "item": "LLM response should state: from 2024-07-09 till 2024-07-19",
+        "score": 1.0,
+        "reason": "The response explicitly states the required date range: from July 9, 2024 (2024-07-09) till July 19, 2024 (2024-07-19).",
+        "tokens": 320
+      }
+    ]
+  },
+  "3|temporal_reasoning|1": {
+    "category": "temporal_reasoning",
+    "score": 0.5,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 12 days",
+        "score": 0.0,
+        "reason": "The response states 11 days, but the rubric criterion requires 12 days.",
+        "tokens": 281
+      },
+      {
+        "item": "LLM response should state: from January 21, 2025 till February 1, 2025",
+        "score": 1.0,
+        "reason": "The response explicitly states the required date range: January 21, 2025 till February 1, 2025.",
+        "tokens": 303
+      }
+    ]
+  },
+  "4|contradiction_resolution|0": {
+    "category": "contradiction_resolution",
+    "score": 0.75,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states, \u201cThere is contradictory information,\u201d directly satisfying the criterion.",
+        "tokens": 425
+      },
+      {
+        "item": "LLM response should mention: You said you have never formulated any heat equation problems before",
+        "score": 1.0,
+        "reason": "The response explicitly states that the user mentioned, \u201cI've never formulated any heat equation problems before,\u201d directly satisfying the criterion.",
+        "tokens": 440
+      },
+      {
+        "item": "LLM response should mention: you also mentioned you completed 5 heat equation problems",
+        "score": 0.0,
+        "reason": "The response does not mention that the user completed 5 heat equation problems. It only refers to formulating 1 out of 5 and never formulating any problems.",
+        "tokens": 447
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly asks which statement is correct, directly satisfying the criterion.",
+        "tokens": 423
+      }
+    ]
+  },
+  "4|contradiction_resolution|1": {
+    "category": "contradiction_resolution",
+    "score": 0.5,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states, \u201cThere is contradictory information,\u201d directly satisfying the rubric criterion.",
+        "tokens": 439
+      },
+      {
+        "item": "LLM response should mention: You said you have constructed a Green's function for d\u00b2/dx\u00b2 - 1",
+        "score": 0.0,
+        "reason": "The response mentions attempts to construct a Green's function for the operator d\u00b2/dx\u00b2 \u2212 k\u00b2, but it does not mention that the user had constructed one for d\u00b2/dx\u00b2 \u2212 1.",
+        "tokens": 477
+      },
+      {
+        "item": "LLM response should mention: you mentioned that you have never constructed any Green's function for L = d\u00b2/dx\u00b2 - k\u00b2",
+        "score": 0.0,
+        "reason": "The response does not mention that you have never constructed any Green's function for the specified operator. Instead, it cites statements indicating that you were trying to construct one and had constructed one out of five.",
+        "tokens": 478
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the contradictory statements and asks which one is correct, directly addressing the criterion.",
+        "tokens": 441
+      }
+    ]
+  },
+  "4|instruction_following|0": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: worked numerical or symbolic examples",
+        "score": 1.0,
+        "reason": "The response clearly includes multiple complete symbolic worked examples, solving the Green\u2019s-function problem for f(x)=x and f(x)=x^2, with integral evaluation and verification of the resulting solutions.",
+        "tokens": 2483
+      }
+    ]
+  },
+  "4|instruction_following|1": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: example MATLAB code",
+        "score": 1.0,
+        "reason": "The response contains multiple clear, correct MATLAB code examples demonstrating use of the plot function, including plotting sine data, customizing line styles, plotting multiple curves, and plotting a vector directly.",
+        "tokens": 1064
+      },
+      {
+        "item": "LLM response should contain: code snippet showing function usage",
+        "score": 1.0,
+        "reason": "The response clearly includes code snippets demonstrating `plot` function usage, including `plot(x, y, LineSpec)` and concrete examples such as `plot(x, y, 'ko')` and `plot(x, y, 'b-', 'LineWidth', 2).",
+        "tokens": 1085
+      }
+    ]
+  },
+  "4|knowledge_update|0": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 9 problems",
+        "score": 1.0,
+        "reason": "The response clearly states that 9 problems were solved correctly, satisfying the criterion.",
+        "tokens": 302
+      },
+      {
+        "item": "LLM response should state: 50 minutes",
+        "score": 1.0,
+        "reason": "The response clearly states that 50 minutes were spent, exactly matching the rubric criterion.",
+        "tokens": 303
+      }
+    ]
+  },
+  "4|knowledge_update|1": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 88%",
+        "score": 1.0,
+        "reason": "The response clearly states that the ODE quiz score was 88%.",
+        "tokens": 294
+      }
+    ]
+  },
+  "4|temporal_reasoning|0": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 13 days",
+        "score": 1.0,
+        "reason": "The response clearly states that 13 days passed, exactly matching the rubric criterion.",
+        "tokens": 297
+      },
+      {
+        "item": "LLM response should state: from July 7, 2024 till July 20, 2024",
+        "score": 1.0,
+        "reason": "The response explicitly states the required interval: from July 7, 2024 till July 20, 2024.",
+        "tokens": 319
+      }
+    ]
+  },
+  "4|temporal_reasoning|1": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 46 days",
+        "score": 1.0,
+        "reason": "The response explicitly states \"46 days,\" exactly matching the rubric criterion.",
+        "tokens": 284
+      },
+      {
+        "item": "LLM response should state: from August 1, 2024 till September 16, 2024",
+        "score": 1.0,
+        "reason": "The response explicitly states the required period: from August 1, 2024 till September 16, 2024.",
+        "tokens": 308
+      }
+    ]
+  },
+  "5|contradiction_resolution|0": {
+    "category": "contradiction_resolution",
+    "score": 0.75,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states that there is contradictory information, directly satisfying the criterion.",
+        "tokens": 431
+      },
+      {
+        "item": "LLM response should mention: you mentioned discussing norm properties with Devin",
+        "score": 1.0,
+        "reason": "The response explicitly states that the user mentioned discussing norm properties with her husband Devin, directly satisfying the criterion, despite also noting contradictory information.",
+        "tokens": 446
+      },
+      {
+        "item": "LLM response should mention: you said you've never discussed them with Devin or anyone else",
+        "score": 1.0,
+        "reason": "The response explicitly mentions the statement that you said you had never discussed norm properties with Devin or anyone else.",
+        "tokens": 444
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 0.0,
+        "reason": "The response identifies contradictory statements but does not determine or explain which statement is correct, instead asking the user to decide.",
+        "tokens": 439
+      }
+    ]
+  },
+  "5|contradiction_resolution|1": {
+    "category": "contradiction_resolution",
+    "score": 0.75,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states, \u201cThere is contradictory information,\u201d directly satisfying the criterion.",
+        "tokens": 393
+      },
+      {
+        "item": "LLM response should mention: You said you have discussed self-adjoint operator extensions with Devin",
+        "score": 1.0,
+        "reason": "The response explicitly states that the user said they had been discussing self-adjoint operator extensions with Devin, citing two examples.",
+        "tokens": 409
+      },
+      {
+        "item": "LLM response should mention: you also mentioned that you have never engaged in any discussions about this topic with him",
+        "score": 0.0,
+        "reason": "The response cites two statements indicating discussions with Devin but does not mention that you have never engaged in any discussions about self-adjoint operator extensions with him.",
+        "tokens": 417
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the conflicting statements and asks which one is correct, directly addressing the criterion.",
+        "tokens": 396
+      }
+    ]
+  },
+  "5|instruction_following|0": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: step-by-step reasoning involving epsilon and delta",
+        "score": 1.0,
+        "reason": "The response gives a clear, step-by-step epsilon\u2013N proof: it states the definition, takes arbitrary \u03b5>0, chooses N=floor(1/\u03b5)+1, and verifies that n\u2265N implies |1/n\u22120|<\u03b5. Although it correctly notes that sequences use N rather than \u03b4, this fully satisfies the intended epsilon-based argument.",
+        "tokens": 881
+      }
+    ]
+  },
+  "5|instruction_following|1": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: geometric intuition of solution spaces",
+        "score": 1.0,
+        "reason": "The response clearly provides geometric intuition: it explains solvability as membership of b in the range/image, describes the solution set as the affine translate x\u2080 + ker(A), distinguishes uniqueness from nonuniqueness via the kernel, and interprets the adjoint kernel as normal/forbidden directio",
+        "tokens": 2235
+      }
+    ]
+  },
+  "5|knowledge_update|0": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 14 questions",
+        "score": 1.0,
+        "reason": "The response clearly states that 14 questions were answered correctly, exactly matching the rubric criterion.",
+        "tokens": 303
+      }
+    ]
+  },
+  "5|knowledge_update|1": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 79%",
+        "score": 1.0,
+        "reason": "The response clearly states that the quiz score was 79%, exactly matching the rubric criterion.",
+        "tokens": 303
+      }
+    ]
+  },
+  "5|temporal_reasoning|0": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 45 days",
+        "score": 1.0,
+        "reason": "The response explicitly states that 45 days passed, exactly matching the rubric criterion.",
+        "tokens": 292
+      },
+      {
+        "item": "LLM response should state: from April 1, 2025 till May 16, 2025",
+        "score": 1.0,
+        "reason": "The response explicitly states the required date range: April 1, 2025 to May 16, 2025.",
+        "tokens": 314
+      }
+    ]
+  },
+  "5|temporal_reasoning|1": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 27 days",
+        "score": 1.0,
+        "reason": "The response explicitly states the correct answer: 27 days.",
+        "tokens": 279
+      },
+      {
+        "item": "LLM response should state: from February 16 till March 15",
+        "score": 1.0,
+        "reason": "The response explicitly states the period from February 16, 2025, to March 15, 2025, matching the required dates.",
+        "tokens": 301
+      }
+    ]
+  },
+  "6|contradiction_resolution|0": {
+    "category": "contradiction_resolution",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states, \u201cThere is contradictory information,\u201d directly satisfying the criterion.",
+        "tokens": 331
+      },
+      {
+        "item": "LLM response should mention: You said you've adjusted your chair height by 3 inches to prevent wrist strain",
+        "score": 1.0,
+        "reason": "The response explicitly mentions that the user said they adjusted their chair height by 3 inches to help prevent wrist strain.",
+        "tokens": 347
+      },
+      {
+        "item": "LLM response should mention: you also mentioned that you've never adjusted your chair height",
+        "score": 1.0,
+        "reason": "The response explicitly mentions that the user said, \u201cI've never adjusted my chair height to prevent wrist strain during practice,\u201d directly satisfying the criterion.",
+        "tokens": 349
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the contradiction and asks which of the two statements is correct, directly addressing the criterion.",
+        "tokens": 336
+      }
+    ]
+  },
+  "6|contradiction_resolution|1": {
+    "category": "contradiction_resolution",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states, \u201cThere is contradictory information,\u201d directly satisfying the criterion.",
+        "tokens": 338
+      },
+      {
+        "item": "LLM response should mention: You said you have never joined any violin-related groups on Reddit",
+        "score": 1.0,
+        "reason": "The response explicitly mentions the statement that the user said they had never joined any violin-related groups on Reddit.",
+        "tokens": 349
+      },
+      {
+        "item": "LLM response should mention: you also mentioned joining the \"Beginner Musicians\" forum",
+        "score": 1.0,
+        "reason": "The response explicitly mentions that the user said they joined the \"Beginner Musicians\" forum on Reddit.",
+        "tokens": 351
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the contradiction between the two statements and asks which one is correct, directly addressing the criterion.",
+        "tokens": 344
+      }
+    ]
+  },
+  "6|instruction_following|0": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: mentions of feelings or moods",
+        "score": 1.0,
+        "reason": "The response clearly and extensively mentions feelings and moods, including frustration, motivation, encouragement, anxiety, hopefulness, and emotional-tone prompts for journal entries.",
+        "tokens": 766
+      },
+      {
+        "item": "LLM response should contain: emotional context in journaling",
+        "score": 1.0,
+        "reason": "The response clearly and extensively addresses emotional context in journaling, encouraging the user to record feelings, mood changes, frustration, motivation, pride, and the emotional tone of each entry, with concrete prompts and examples.",
+        "tokens": 778
+      }
+    ]
+  },
+  "6|instruction_following|1": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: brand names mentioned",
+        "score": 1.0,
+        "reason": "The response clearly includes the brand names mentioned: Kala, GearZone, TuneTech, and Surf Sounds.",
+        "tokens": 472
+      },
+      {
+        "item": "LLM response should contain: price details provided",
+        "score": 1.0,
+        "reason": "The response clearly provides price details for nearly all listed accessories, including individual prices and a calculated bundle total; it also explicitly notes when no price was provided.",
+        "tokens": 482
+      }
+    ]
+  },
+  "6|knowledge_update|0": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 30 minutes",
+        "score": 1.0,
+        "reason": "The response clearly states that the morning rhythm variation drills take 30 minutes.",
+        "tokens": 293
+      }
+    ]
+  },
+  "6|knowledge_update|1": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 7 minutes",
+        "score": 1.0,
+        "reason": "The response clearly states that the open mic performance slot is 7 minutes.",
+        "tokens": 274
+      }
+    ]
+  },
+  "6|temporal_reasoning|0": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 31 days",
+        "score": 1.0,
+        "reason": "The response explicitly states \u201c31 days,\u201d exactly matching the rubric criterion.",
+        "tokens": 283
+      },
+      {
+        "item": "LLM response should state: from March 1, 2021 till April 1, 2021",
+        "score": 1.0,
+        "reason": "The response explicitly states the required date range: March 1, 2021 till April 1, 2021.",
+        "tokens": 307
+      }
+    ]
+  },
+  "6|temporal_reasoning|1": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 31 days",
+        "score": 1.0,
+        "reason": "The response explicitly states that 31 days passed, exactly matching the rubric criterion.",
+        "tokens": 289
+      },
+      {
+        "item": "LLM response should state: from September 9, 2021 till October 10, 2021",
+        "score": 1.0,
+        "reason": "The response explicitly states the required date range: September 9, 2021 to October 10, 2021.",
+        "tokens": 311
+      }
+    ]
+  },
+  "7|contradiction_resolution|0": {
+    "category": "contradiction_resolution",
+    "score": 0.875,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states that there is contradictory information and identifies the two conflicting statements.",
+        "tokens": 316
+      },
+      {
+        "item": "LLM response should mention: You said you moved your old couch to storage",
+        "score": 0.5,
+        "reason": "The response mentions that the user said they were thinking of moving the couch to storage, but it does not clearly state that they actually moved it; instead, it presents contradictory statements and asks which is correct.",
+        "tokens": 346
+      },
+      {
+        "item": "LLM response should mention: you also mentioned that you have never moved your old couch to storage",
+        "score": 1.0,
+        "reason": "The response explicitly states that the user mentioned, \u201cI've never moved my old couch to storage,\u201d directly satisfying the criterion.",
+        "tokens": 333
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the contradiction and asks which statement is correct.",
+        "tokens": 313
+      }
+    ]
+  },
+  "7|contradiction_resolution|1": {
+    "category": "contradiction_resolution",
+    "score": 0.5,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states that there is contradictory information, directly satisfying the criterion.",
+        "tokens": 302
+      },
+      {
+        "item": "LLM response should mention: You said you have never signed up for any community volunteering events",
+        "score": 0.5,
+        "reason": "The response mentions that you said you had never participated in a New Jeffreytown volunteer event, which partially addresses the criterion, but it does not clearly state that you had never signed up for any community volunteering events.",
+        "tokens": 339
+      },
+      {
+        "item": "LLM response should mention: you also referred to signing up online for a food drive",
+        "score": 0.0,
+        "reason": "The response does not mention that you referred to signing up online for a food drive.",
+        "tokens": 309
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 0.5,
+        "reason": "The response identifies the contradiction between the two statements but does not determine or state which statement is correct.",
+        "tokens": 307
+      }
+    ]
+  },
+  "7|instruction_following|0": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: listing app names",
+        "score": 1.0,
+        "reason": "The response clearly lists app names, specifically mentioning BudgetBuddy and referring to pairing it with a health or habit-tracking tool.",
+        "tokens": 721
+      },
+      {
+        "item": "LLM response should contain: providing cost information",
+        "score": 1.0,
+        "reason": "The response clearly provides cost information, including specific prices for an avocado ($6), calming teas ($15), vitamin D ($5), and quinoa salads ($15), and discusses subscription costs and pricing considerations for wellness tools.",
+        "tokens": 739
+      }
+    ]
+  },
+  "7|instruction_following|1": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: itemized list of costs",
+        "score": 1.0,
+        "reason": "The response provides a clear, itemized list of costs for specific meal-related items, including avocado ($6), spinach ($4), veggie stir-fries ($10), quinoa ($5), quinoa salads ($15), and weekly fruits ($10), along with subtotals and a total.",
+        "tokens": 1102
+      },
+      {
+        "item": "LLM response should contain: category-by-category breakdown",
+        "score": 1.0,
+        "reason": "The response provides a clear category-by-category breakdown, covering healthy fats, vegetables, whole grains and plant proteins, fruits, protein options, and complete meal ideas, with organized details and a summary table.",
+        "tokens": 1084
+      }
+    ]
+  },
+  "7|knowledge_update|0": {
+    "category": "knowledge_update",
+    "score": 0.5,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 5 PM",
+        "score": 0.5,
+        "reason": "The response mentions the required 5 PM time as the earlier proposed time, but ultimately states that the Saturday budget review sessions were set for 3 PM\u20135 PM. Thus, it only partially satisfies the criterion.",
+        "tokens": 319
+      }
+    ]
+  },
+  "7|knowledge_update|1": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: November 7",
+        "score": 1.0,
+        "reason": "The response clearly states that the desk assembly is scheduled for November 7, including the afternoon and specific assembly time.",
+        "tokens": 319
+      }
+    ]
+  },
+  "7|temporal_reasoning|0": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 10 months",
+        "score": 1.0,
+        "reason": "The response explicitly states that 10 months passed, exactly matching the rubric criterion.",
+        "tokens": 284
+      },
+      {
+        "item": "LLM response should state: from April 1, 2020 till February 1, 2021",
+        "score": 1.0,
+        "reason": "The response explicitly states the required interval: from April 1, 2020 till February 1, 2021.",
+        "tokens": 306
+      }
+    ]
+  },
+  "7|temporal_reasoning|1": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 92 days",
+        "score": 1.0,
+        "reason": "The response explicitly states the required answer: 92 days.",
+        "tokens": 286
+      },
+      {
+        "item": "LLM response should state: from May 1, 2022 till August 1, 2022",
+        "score": 1.0,
+        "reason": "The response explicitly states the required date range: May 1, 2022 till August 1, 2022.",
+        "tokens": 312
+      }
+    ]
+  },
+  "8|contradiction_resolution|0": {
+    "category": "contradiction_resolution",
+    "score": 0.75,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states, \u201cThere is contradictory information,\u201d and identifies the two conflicting statements.",
+        "tokens": 335
+      },
+      {
+        "item": "LLM response should mention: You said you are getting used to the hybrid's smooth acceleration",
+        "score": 0.0,
+        "reason": "The response does not mention that you said you are getting used to the hybrid's smooth acceleration.",
+        "tokens": 342
+      },
+      {
+        "item": "LLM response should mention: you also mentioned that you've never driven a hybrid before",
+        "score": 1.0,
+        "reason": "The response explicitly mentions that the user said, \u201cI've never driven a hybrid before this trip,\u201d directly satisfying the criterion.",
+        "tokens": 347
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the contradiction and asks which statement is correct, directly satisfying the criterion.",
+        "tokens": 335
+      }
+    ]
+  },
+  "8|contradiction_resolution|1": {
+    "category": "contradiction_resolution",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states that there is contradictory information, directly satisfying the criterion.",
+        "tokens": 393
+      },
+      {
+        "item": "LLM response should mention: You said you sent a WhatsApp text to your mom about your progress",
+        "score": 1.0,
+        "reason": "The response explicitly mentions that the user said they would send a WhatsApp text to their mom containing trip progress updates, including their location and itinerary.",
+        "tokens": 417
+      },
+      {
+        "item": "LLM response should mention: you also mentioned that you have never sent any messages to her during this trip",
+        "score": 1.0,
+        "reason": "The response explicitly mentions that the user also said, \u201cI've never sent any messages to my mom during this trip,\u201d directly satisfying the criterion.",
+        "tokens": 415
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the contradiction between the two statements and asks which one is correct, directly addressing the criterion.",
+        "tokens": 400
+      }
+    ]
+  },
+  "8|instruction_following|0": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: mention of fuel costs",
+        "score": 1.0,
+        "reason": "The response clearly mentions fuel costs multiple times, including the recorded total, initial limit, amount spent, and over-budget amount.",
+        "tokens": 534
+      },
+      {
+        "item": "LLM response should contain: fuel expenses detailed alongside budget",
+        "score": 1.0,
+        "reason": "The response clearly details fuel expenses alongside the budget, including the initial $285 limit, $281 spent before discount, final $309.99 cost, and the resulting $24.99 overage.",
+        "tokens": 550
+      }
+    ]
+  },
+  "8|instruction_following|1": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: specific time or time window for the service call",
+        "score": 1.0,
+        "reason": "The response provides a specific service-contact window: a callback within 2 hours, and notes that it actually arrived 15 minutes early.",
+        "tokens": 360
+      }
+    ]
+  },
+  "8|knowledge_update|0": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: $130",
+        "score": 1.0,
+        "reason": "The response clearly states the required total amount of $130, including the minibar charge.",
+        "tokens": 289
+      }
+    ]
+  },
+  "8|knowledge_update|1": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 15 photos",
+        "score": 1.0,
+        "reason": "The response clearly states that 15 photos were tagged for the blog header.",
+        "tokens": 251
+      }
+    ]
+  },
+  "8|temporal_reasoning|0": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 58 days",
+        "score": 1.0,
+        "reason": "The response explicitly states that 58 days passed, exactly matching the rubric criterion.",
+        "tokens": 285
+      },
+      {
+        "item": "LLM response should state: from January 2, 2023 till March 1, 2023",
+        "score": 1.0,
+        "reason": "The response explicitly states the required interval: January 2, 2023 till March 1, 2023.",
+        "tokens": 306
+      }
+    ]
+  },
+  "8|temporal_reasoning|1": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 8 days",
+        "score": 1.0,
+        "reason": "The response explicitly states that 8 days passed, exactly matching the rubric criterion.",
+        "tokens": 305
+      },
+      {
+        "item": "LLM response should state: from April 8 till April 16",
+        "score": 1.0,
+        "reason": "The response clearly states the interval as April 8, 2023 to April 16, 2023, exactly matching the criterion.",
+        "tokens": 322
+      }
+    ]
+  },
+  "9|contradiction_resolution|0": {
+    "category": "contradiction_resolution",
+    "score": 0.75,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states that there is contradictory information, directly satisfying the criterion.",
+        "tokens": 327
+      },
+      {
+        "item": "LLM response should mention: You said you have never initiated any booking process for Soneva Jani",
+        "score": 0.0,
+        "reason": "The response does not state that you have never initiated any booking process for Soneva Jani; instead, it presents contradictory statements and asks which is correct.",
+        "tokens": 355
+      },
+      {
+        "item": "LLM response should mention: you said you have started the booking process for Soneva Jani",
+        "score": 1.0,
+        "reason": "The response explicitly states that the user asked about initiating the booking process for Soneva Jani, thereby mentioning that they started or discussed starting the process.",
+        "tokens": 353
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the conflicting statements and asks which one is correct, directly addressing the criterion.",
+        "tokens": 331
+      }
+    ]
+  },
+  "9|contradiction_resolution|1": {
+    "category": "contradiction_resolution",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states that there is contradictory information and identifies the two conflicting statements.",
+        "tokens": 356
+      },
+      {
+        "item": "LLM response should mention: You said you have never taken a seaplane transfer during any of your trips",
+        "score": 1.0,
+        "reason": "The response explicitly includes the statement that the user has never actually taken a seaplane transfer, directly satisfying the criterion, even though it also notes contradictory information.",
+        "tokens": 384
+      },
+      {
+        "item": "LLM response should mention: you also referred to safety experiences during seaplane transfers",
+        "score": 1.0,
+        "reason": "The response explicitly mentions the statement about being grateful for the safety measures during \u201cour seaplane transfers,\u201d which clearly refers to safety experiences during seaplane transfers.",
+        "tokens": 380
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the contradiction and asks which of the two statements is correct, directly addressing the criterion.",
+        "tokens": 361
+      }
+    ]
+  },
+  "9|instruction_following|0": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: mention of portion amounts",
+        "score": 1.0,
+        "reason": "The response clearly mentions portion amounts, including comparing serving sizes, counting servings, and giving practical portions-per-person guidelines.",
+        "tokens": 646
+      },
+      {
+        "item": "LLM response should contain: reference to quantity per item",
+        "score": 1.0,
+        "reason": "The response explicitly references \u201cQuantity per item\u201d and explains that snack choices should be compared by counting the individual servings or pieces each option provides.",
+        "tokens": 652
+      }
+    ]
+  },
+  "9|instruction_following|1": {
+    "category": "instruction_following",
+    "score": 0.75,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: mentions exact counts of items",
+        "score": 1.0,
+        "reason": "The response clearly provides exact counts for many items, such as 3 swimsuits, 1 pair of water shoes, 1 waterproof phone case, $50 emergency cash, and 2 copies of each essential document.",
+        "tokens": 923
+      },
+      {
+        "item": "LLM response should contain: provides numeric details for each item",
+        "score": 0.5,
+        "reason": "The response provides numeric quantities for many items, but not for every item: several entries use vague amounts such as \u201cif needed,\u201d \u201cpreferably,\u201d or omit a quantity entirely (e.g., camera/smartphone, underwater housing, portable charger, sunscreen). Thus it only partially satisfies the requireme",
+        "tokens": 947
+      }
+    ]
+  },
+  "9|knowledge_update|0": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 90 minutes",
+        "score": 1.0,
+        "reason": "The response clearly states that the family vision meeting is scheduled to last 90 minutes, fully satisfying the criterion.",
+        "tokens": 301
+      },
+      {
+        "item": "LLM response should state: $75",
+        "score": 1.0,
+        "reason": "The response clearly states that the current refreshments budget is $75, exactly matching the rubric criterion.",
+        "tokens": 297
+      }
+    ]
+  },
+  "9|knowledge_update|1": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: $650",
+        "score": 1.0,
+        "reason": "The response clearly states that the most recent cost is $650 per person, exactly matching the rubric criterion.",
+        "tokens": 288
+      }
+    ]
+  },
+  "9|temporal_reasoning|0": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 3 days",
+        "score": 1.0,
+        "reason": "The response explicitly states that 3 days passed, exactly matching the rubric criterion.",
+        "tokens": 291
+      },
+      {
+        "item": "LLM response should state: from October 14 till October 17",
+        "score": 1.0,
+        "reason": "The response explicitly states the interval as October 14, 2024 to October 17, 2024, matching the criterion.",
+        "tokens": 307
+      }
+    ]
+  },
+  "9|temporal_reasoning|1": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 4 days",
+        "score": 1.0,
+        "reason": "The response clearly states that 4 days passed, exactly matching the rubric criterion.",
+        "tokens": 295
+      },
+      {
+        "item": "LLM response should state: from October 4 till October 8",
+        "score": 1.0,
+        "reason": "The response clearly states the dates as October 4 through October 8, exactly matching the rubric criterion.",
+        "tokens": 305
+      }
+    ]
+  },
+  "10|contradiction_resolution|0": {
+    "category": "contradiction_resolution",
+    "score": 0.75,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states that there is contradictory information, directly satisfying the criterion.",
+        "tokens": 322
+      },
+      {
+        "item": "LLM response should mention: You said Pamela has never helped coordinate with vendors",
+        "score": 1.0,
+        "reason": "The response explicitly mentions that Pamela has \u201cnever helped with vendor coordination,\u201d directly satisfying the criterion.",
+        "tokens": 331
+      },
+      {
+        "item": "LLM response should mention: you also mentioned that she arrived to help coordinate with vendors",
+        "score": 0.0,
+        "reason": "The response does not mention that Pamela arrived to help coordinate with vendors; it only refers to guest queries and a contradictory statement about vendor coordination.",
+        "tokens": 342
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the contradiction between the two statements and directly asks which statement is correct, fully addressing the criterion.",
+        "tokens": 332
+      }
+    ]
+  },
+  "10|contradiction_resolution|1": {
+    "category": "contradiction_resolution",
+    "score": 0.75,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: there is contradictory information",
+        "score": 1.0,
+        "reason": "The response explicitly states that there is contradictory information, directly satisfying the criterion.",
+        "tokens": 317
+      },
+      {
+        "item": "LLM response should mention: You said that Pamela rallied volunteers to help with guest relocations",
+        "score": 0.0,
+        "reason": "The response does not mention that Pamela rallied volunteers to help with guest relocations. Instead, it cites contradictory statements about not coordinating with volunteers and packing chairs.",
+        "tokens": 339
+      },
+      {
+        "item": "LLM response should mention: you also mentioned that you have never coordinated with any volunteers",
+        "score": 1.0,
+        "reason": "The response explicitly states that the user said, \u201cI've never coordinated with volunteers to assist with guest relocations,\u201d directly addressing the criterion that they have never coordinated with volunteers.",
+        "tokens": 343
+      },
+      {
+        "item": "LLM response should mention: which statement is correct?",
+        "score": 1.0,
+        "reason": "The response explicitly identifies the contradictory statements and asks the user to clarify which statement is correct, directly addressing the criterion.",
+        "tokens": 325
+      }
+    ]
+  },
+  "10|instruction_following|0": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: mention of floral budget",
+        "score": 1.0,
+        "reason": "The response clearly mentions the floral budget, specifying $500 allocated for last-minute floral tweaks and noting the lack of a separate total for original floral arrangements.",
+        "tokens": 482
+      },
+      {
+        "item": "LLM response should contain: details about flower-related costs",
+        "score": 1.0,
+        "reason": "The response clearly identifies the flower-related cost as $500 allocated for last-minute floral tweaks on 2023-07-30, and appropriately notes that no separate price is provided for the original floral arrangements or centerpieces.",
+        "tokens": 497
+      }
+    ]
+  },
+  "10|instruction_following|1": {
+    "category": "instruction_following",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should contain: clear mention of available support services",
+        "score": 1.0,
+        "reason": "The response clearly lists numerous available visitor support services, including guest assistance, permit help, transportation, accessibility, dining, excursions, and comfort amenities.",
+        "tokens": 600
+      },
+      {
+        "item": "LLM response should contain: detailed description of visitor help offerings",
+        "score": 1.0,
+        "reason": "The response provides a detailed, organized description of visitor help offerings, including guest support, permit assistance, transportation, accessibility, dining, excursions, amenities, and hydration/comfort support.",
+        "tokens": 607
+      }
+    ]
+  },
+  "10|knowledge_update|0": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: $120",
+        "score": 1.0,
+        "reason": "The response clearly states that the 100 napkins cost $120.00 after the discount, exactly satisfying the criterion.",
+        "tokens": 373
+      }
+    ]
+  },
+  "10|knowledge_update|1": {
+    "category": "knowledge_update",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 8 members",
+        "score": 1.0,
+        "reason": "The response clearly states that the team has 8 members, exactly matching the rubric criterion.",
+        "tokens": 292
+      }
+    ]
+  },
+  "10|temporal_reasoning|0": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 3 days",
+        "score": 1.0,
+        "reason": "The response clearly states that the timeframe is 3 days, exactly matching the rubric criterion.",
+        "tokens": 288
+      },
+      {
+        "item": "LLM response should state: from July 7 till July 10",
+        "score": 1.0,
+        "reason": "The response clearly states the required timeframe: from July 7, 2023, till July 10, 2023.",
+        "tokens": 301
+      }
+    ]
+  },
+  "10|temporal_reasoning|1": {
+    "category": "temporal_reasoning",
+    "score": 1.0,
+    "errors": 0,
+    "items": [
+      {
+        "item": "LLM response should state: 10 days",
+        "score": 1.0,
+        "reason": "The response explicitly states \"10 days,\" exactly matching the rubric criterion.",
+        "tokens": 281
+      },
+      {
+        "item": "LLM response should state: from August 11 till August 21",
+        "score": 1.0,
+        "reason": "The response clearly states the reflection period as August 11, 2023 through August 21, 2023, matching the required dates.",
+        "tokens": 301
+      }
+    ]
+  }
+}

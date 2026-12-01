@@ -1,0 +1,43 @@
+=== labels
+
+Evaluation results by task:
+	single-session-user: 0.9857 (70)
+	single-session-preference: 0.9 (30)
+	single-session-assistant: 1.0 (56)
+	multi-session: 0.8346 (133)
+	temporal-reasoning: 0.9098 (133)
+	knowledge-update: 0.9359 (78)
+
+Task-averaged Accuracy: 0.9277
+Overall Accuracy: 0.914
+Abstention Accuracy: 0.9 (30)
+=== labels_untouched150
+<judge-venv>/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+<judge-venv>/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+Evaluation results by task:
+	single-session-user: 1.0 (6)
+	single-session-preference: nan (0)
+	single-session-assistant: nan (0)
+	multi-session: 0.8462 (65)
+	temporal-reasoning: 0.8923 (65)
+	knowledge-update: 0.9286 (14)
+
+Task-averaged Accuracy: nan
+Overall Accuracy: 0.88
+Abstention Accuracy: 0.8889 (9)
+=== labels_stored350
+
+Evaluation results by task:
+	single-session-user: 0.9844 (64)
+	single-session-preference: 0.9 (30)
+	single-session-assistant: 1.0 (56)
+	multi-session: 0.8235 (68)
+	temporal-reasoning: 0.9265 (68)
+	knowledge-update: 0.9375 (64)
+
+Task-averaged Accuracy: 0.9286
+Overall Accuracy: 0.9286
+Abstention Accuracy: 0.9048 (21)

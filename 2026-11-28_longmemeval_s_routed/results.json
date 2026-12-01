@@ -1,0 +1,175 @@
+[
+ {
+  "policy": "one read (B), no routing",
+  "screening_reads": [
+   "B"
+  ],
+  "escalated": 0,
+  "correct": 457,
+  "acc": 91.4,
+  "ci": [
+   88.8,
+   93.8
+  ],
+  "task_avg": 92.77,
+  "by_type": {
+   "single-session-user": 69,
+   "single-session-assistant": 56,
+   "single-session-preference": 27,
+   "multi-session": 111,
+   "knowledge-update": 73,
+   "temporal-reasoning": 121
+  },
+  "abstention": 27,
+  "untouched150": 132,
+  "reader_input_tokens_mean": 3828,
+  "cost_per_1k_answer_pass": 1.87,
+  "cost_per_1k_total": 1.87
+ },
+ {
+  "policy": "three reads B, C, D (run E, as reported)",
+  "screening_reads": [
+   "B",
+   "C",
+   "D"
+  ],
+  "escalated": 76,
+  "correct": 467,
+  "acc": 93.4,
+  "ci": [
+   91.2,
+   95.4
+  ],
+  "task_avg": 94.2,
+  "by_type": {
+   "single-session-user": 69,
+   "single-session-assistant": 56,
+   "single-session-preference": 27,
+   "multi-session": 115,
+   "knowledge-update": 75,
+   "temporal-reasoning": 125
+  },
+  "abstention": 29,
+  "untouched150": 136,
+  "reader_input_tokens_mean": 4121,
+  "cost_per_1k_answer_pass": 3.91,
+  "cost_per_1k_total": 9.28
+ },
+ {
+  "policy": "two reads B, D",
+  "screening_reads": [
+   "B",
+   "D"
+  ],
+  "escalated": 59,
+  "correct": 468,
+  "acc": 93.6,
+  "ci": [
+   91.4,
+   95.6
+  ],
+  "task_avg": 94.32,
+  "by_type": {
+   "single-session-user": 69,
+   "single-session-assistant": 56,
+   "single-session-preference": 27,
+   "multi-session": 117,
+   "knowledge-update": 75,
+   "temporal-reasoning": 124
+  },
+  "abstention": 29,
+  "untouched150": 136,
+  "reader_input_tokens_mean": 4059,
+  "cost_per_1k_answer_pass": 3.47,
+  "cost_per_1k_total": 5.1
+ },
+ {
+  "policy": "two reads B, C",
+  "screening_reads": [
+   "B",
+   "C"
+  ],
+  "escalated": 45,
+  "correct": 460,
+  "acc": 92.0,
+  "ci": [
+   89.6,
+   94.4
+  ],
+  "task_avg": 93.14,
+  "by_type": {
+   "single-session-user": 69,
+   "single-session-assistant": 56,
+   "single-session-preference": 27,
+   "multi-session": 111,
+   "knowledge-update": 73,
+   "temporal-reasoning": 124
+  },
+  "abstention": 27,
+  "untouched150": 134,
+  "reader_input_tokens_mean": 4007,
+  "cost_per_1k_answer_pass": 3.13,
+  "cost_per_1k_total": 7.03
+ },
+ {
+  "policy": "two reads C, D",
+  "screening_reads": [
+   "C",
+   "D"
+  ],
+  "escalated": 64,
+  "correct": 469,
+  "acc": 93.8,
+  "ci": [
+   91.6,
+   95.8
+  ],
+  "task_avg": 94.54,
+  "by_type": {
+   "single-session-user": 69,
+   "single-session-assistant": 56,
+   "single-session-preference": 27,
+   "multi-session": 115,
+   "knowledge-update": 76,
+   "temporal-reasoning": 126
+  },
+  "abstention": 29,
+  "untouched150": 137,
+  "reader_input_tokens_mean": 5389,
+  "cost_per_1k_answer_pass": 5.02,
+  "cost_per_1k_total": 7.03
+ },
+ {
+  "policy": "two reads B, D, two-way comparison",
+  "screening_reads": [
+   "B",
+   "D"
+  ],
+  "escalated": 64,
+  "correct": 468,
+  "acc": 93.6,
+  "ci": [
+   91.4,
+   95.6
+  ],
+  "task_avg": 94.32,
+  "by_type": {
+   "single-session-user": 69,
+   "single-session-assistant": 56,
+   "single-session-preference": 27,
+   "multi-session": 117,
+   "knowledge-update": 75,
+   "temporal-reasoning": 124
+  },
+  "abstention": 29,
+  "untouched150": 136,
+  "reader_input_tokens_mean": 4086,
+  "cost_per_1k_answer_pass": 3.57,
+  "cost_per_1k_total": 5.21,
+  "unread": [],
+  "bounds_if_unread_escalated": [
+   468,
+   468
+  ]
+ }
+]

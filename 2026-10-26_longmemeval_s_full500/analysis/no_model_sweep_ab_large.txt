@@ -1,0 +1,27 @@
+PACKING-LOSS old 078150f1 multi-session context 2/3 sources 3/3
+MISS 078150f1 multi-session 2/3 src=26 | How much more money did I raise than my initial goal in the charity cycling event?
+PACKING-LOSS new 078150f1 multi-session context 2/3 sources 3/3
+MISS 078150f1 multi-session 2/3 src=26 | How much more money did I raise than my initial goal in the charity cycling event?
+MISS gpt4_68e94288 temporal-reasoning 0/1 src=57 | What was the social media activity I participated 5 days ago?
+MISS gpt4_68e94288 temporal-reasoning 0/1 src=57 | What was the social media activity I participated 5 days ago?
+MISS 6d550036 multi-session 3/4 src=61 | How many projects have I led or am currently leading?
+MISS 6d550036 multi-session 3/4 src=61 | How many projects have I led or am currently leading?
+MISS 9aaed6a3 multi-session 0/2 src=20 | How much cashback did I earn at SaveMart last Thursday?
+MISS ba358f49 multi-session 1/2 src=70 | How many years will I be when my friend Rachel gets married?
+MISS ba358f49 multi-session 1/2 src=70 | How many years will I be when my friend Rachel gets married?
+MISS gpt4_e061b84f temporal-reasoning 2/3 src=75 | What is the order of the three sports events I participated in during the past month, from earliest to latest?
+MISS gpt4_e061b84f temporal-reasoning 2/3 src=75 | What is the order of the three sports events I participated in during the past month, from earliest to latest?
+MISS 2ebe6c92 temporal-reasoning 1/2 src=26 | Which book did I finish a week ago?
+MISS 2ebe6c92 temporal-reasoning 1/2 src=46 | Which book did I finish a week ago?
+MISS 9a707b82 temporal-reasoning 0/1 src=120 | I mentioned cooking something for my friend a couple of days ago. What was it?
+MISS 9a707b82 temporal-reasoning 0/1 src=120 | I mentioned cooking something for my friend a couple of days ago. What was it?
+MISS gpt4_8279ba03 temporal-reasoning 0/1 src=30 | What kitchen appliance did I buy 10 days ago?
+MISS 06f04340 single-session-preference 0/1 src=37 | What should I serve for dinner this weekend with my homegrown ingredients?
+MISS 06f04340 single-session-preference 0/1 src=37 | What should I serve for dinner this weekend with my homegrown ingredients?
+ALL                       old 470/479 (retrieved 471/479) rec 0.988 ~5771t | new 470/479 (retrieved 471/479) rec 0.988 ~5811t
+single-session-user       old 64/64 (retrieved 64/64) rec 1.000 ~3768t | new 64/64 (retrieved 64/64) rec 1.000 ~3768t
+multi-session             old 122/125 (retrieved 123/125) rec 0.991 ~6451t | new 121/125 (retrieved 122/125) rec 0.983 ~6448t
+temporal-reasoning        old 127/132 (retrieved 127/132) rec 0.971 ~6081t | new 128/132 (retrieved 128/132) rec 0.979 ~6225t
+knowledge-update          old 72/72 (retrieved 72/72) rec 1.000 ~5216t | new 72/72 (retrieved 72/72) rec 1.000 ~5216t
+single-session-assistant  old 56/56 (retrieved 56/56) rec 1.000 ~6933t | new 56/56 (retrieved 56/56) rec 1.000 ~6933t
+single-session-preference old 29/30 (retrieved 29/30) rec 0.967 ~5017t | new 29/30 (retrieved 29/30) rec 0.967 ~5017t
